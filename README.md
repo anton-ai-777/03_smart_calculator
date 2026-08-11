@@ -1,67 +1,39 @@
-# 🧮 Smart Calculator
+# 🧮 Умный калькулятор
 
-Console calculator that performs basic arithmetic operations and handles invalid input.
+Консольный калькулятор на Python для выполнения базовых арифметических операций.
 
-## 🚀 Features
+Проект создан в рамках обучения Python и демонстрирует работу с условиями, вводом данных и обработкой ошибок.
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division
-- 🚫 Division by zero protection
-- ⚠️ Error message for an unknown operation
+## 🚀 Возможности
 
-## 🧠 What I Learned
+- ➕ Сложение
+- ➖ Вычитание
+- ✖️ Умножение
+- ➗ Деление
+- 🚫 Проверка деления на ноль
+- ⚠️ Обработка неизвестной операции
+- 🔢 Работа с числами, введёнными пользователем
 
-- Variables
-- `input()`
-- Type conversion
-- Arithmetic operators
-- `if / elif / else`
-- Comparisons
-- Basic input validation
-- Error handling with conditional logic
+## 🧠 Что изучено
 
-## 🛠️ Technologies
+В процессе создания проекта изучены:
 
-- Python 3
-- Git
-- GitHub
+- переменные;
+- ввод данных через `input()`;
+- преобразование типов через `float()`;
+- условные конструкции `if / elif / else`;
+- арифметические операции;
+- обработка ошибок;
+- форматирование вывода.
 
-## ▶️ How to Run
+## 🛠 Используемые технологии
 
-Clone the repository:
+- Python 3.13
+- Стандартные возможности Python
+
+## ▶️ Запуск
+
+Клонируйте репозиторий:
 
 ```bash
 git clone https://github.com/anton-ai-777/03_smart_calculator.git
-```
-
-Go to the project directory:
-
-```bash
-cd 03_smart_calculator
-```
-
-Run the calculator:
-
-```bash
-python smart_calculator.py
-```
-
-## 💻 Example
-
-```text
-===== Smart Calculator =====
-
-Введите первое число: 10
-Введите операцию: +
-Введите второе число: 5
-
-Результат: 15
-```
-
-## 📚 Project Status
-
-Completed educational project.
-
-This project is part of my Python → AI Engineer learning journey.
